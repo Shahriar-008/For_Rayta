@@ -173,8 +173,11 @@ And here's to us,
 still writing our little story,
 one beautiful page at a time.
 
-Happy birthday to my favourite girl,
-my Cherriepie. 🍒
+Lastly....
+I would like to wish you one more time
+Happy Birthday
+my favourite girl,
+my cherriepie.
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
