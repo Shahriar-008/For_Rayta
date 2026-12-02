@@ -175,10 +175,6 @@ one beautiful page at a time.
 
 Happy birthday to my favourite girl,
 my Cherriepie. 🍒
-
-lastly...
-I'd like to wish again to the prettiest girl I know
-a very happy birthday Cherriepie 🍒
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
