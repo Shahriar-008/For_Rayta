@@ -96,8 +96,9 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
+I am glad we met
 thanks for the friendship we made
+thanks for the love you are giving
 thanks for everything
 
 I wish you all the best
@@ -118,7 +119,8 @@ but...
 don't worry
 
 because...
-God has your back
+Allah has your back
+also me....
 
 and
 this year will be better
@@ -134,8 +136,8 @@ fill it with your most beautiful smile
 and make it the best memory..
 
 lastly...
-I'd like to wish you one more time
-a very happy birthday Rayta ❤️
+I'd like to wish again to the prettiest girl I know
+a very happy birthday Cherriepie 🍒
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
