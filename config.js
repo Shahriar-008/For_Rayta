@@ -54,6 +54,7 @@ window.BDAY_CONFIG = {
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
     { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo4.jpg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
