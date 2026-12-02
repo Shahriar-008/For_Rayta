@@ -78,7 +78,6 @@ window.BDAY_CONFIG = {
   message: `
 Today is...
 as beautiful as other days
-
 but you realize
 another year has gone
 in a blink of the eyes
@@ -88,19 +87,25 @@ Do you know..?
 today is just special
 as special as you...
 
-that's why
-Let's make it...
+that's why, let's make it...
 the best celebration ever
-
 and let me share...
 a piece of happiness to you
-I made all this...
-as a birthday present to you
+I made all this as a birthday present to you
 
 I am glad we met
 thanks for the friendship we made
 thanks for the love you are giving
 thanks for everything
+
+And if I could turn back time...
+I'd still look for you
+in a thousand different lifetimes.
+
+Through all the seasons we've passed,
+through all the laughter and tears,
+I'm grateful that somehow,
+our paths crossed in this little universe.
 
 I wish you all the best
 May your life be at ease
@@ -118,7 +123,6 @@ indeed..
 
 but...
 don't worry
-
 because...
 Allah has your back
 also me....
@@ -132,9 +136,45 @@ happiness along the way
 keep your spirit up
 enjoy every single moment...
 that you experience today
-
 fill it with your most beautiful smile
 and make it the best memory..
+
+And just like a sunflower
+that always finds its way towards the light,
+may you always find reasons to smile,
+even on your darkest days.
+
+May you never lose that little spark
+that makes you, you.
+If life were an endless ocean,
+I hope you never stop exploring.
+
+May you find oceans of happiness,
+shores of peace,
+and skies wide enough
+for every dream you've ever dared to dream.
+
+And whenever the waves get rough,
+remember that you were born to sail,
+not to be afraid of the waves.
+
+And after all these years,
+if there's one thing I still wish for,
+it's to see you happy.
+
+Not just today,
+not just this year,
+but in every little tomorrow
+that life has waiting for you.
+
+Here's to another year of becoming,
+discovering, and blooming.
+And here's to us,
+still writing our little story,
+one beautiful page at a time.
+
+Happy birthday to my favourite girl,
+my Cherriepie. 🍒
 
 lastly...
 I'd like to wish again to the prettiest girl I know
