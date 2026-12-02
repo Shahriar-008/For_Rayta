@@ -85,7 +85,7 @@ in a blink of the eyes
 however
 Do you know..?
 today is just special
-so special to you
+as special as you...
 
 that's why
 Let's make it...
